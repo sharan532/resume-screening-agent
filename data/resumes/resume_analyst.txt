@@ -1,0 +1,12 @@
+Name: Meera Iyer (fictional)
+Summary: Data analyst with 3 years of experience turning data into reports and dashboards.
+
+Experience:
+Data Analyst, Crestline Retail (2023 - Present)
+- Wrote complex SQL queries on tables with millions of rows
+- Built Power BI dashboards used weekly by the sales leadership team
+- Used Python and pandas to clean and analyze customer data
+- Presented monthly insights to non-technical managers
+- Ran A/B tests on email campaigns and reported conversion differences
+
+Skills: SQL, Power BI, Python, pandas, Excel, statistics

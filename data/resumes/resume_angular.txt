@@ -1,0 +1,11 @@
+Name: Karthik Raman (fictional)
+Summary: Frontend developer with 2 years of experience building Angular applications.
+
+Experience:
+Frontend Developer, PixelWorks (2024 - Present)
+- Built Angular components and services in TypeScript
+- Integrated REST APIs and handled loading and error states
+- Created responsive layouts with HTML, CSS and Bootstrap
+- Participated in code reviews using Git and pull requests
+
+Skills: Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, Git

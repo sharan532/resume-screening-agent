@@ -1,0 +1,17 @@
+Job Title: Frontend Developer (Angular)
+Company: Lumen Studio (fictional)
+
+About the role:
+We are looking for a Frontend Developer to build responsive web interfaces for our customer portal.
+
+Requirements:
+- At least 2 years of professional experience with Angular
+- Strong knowledge of TypeScript and JavaScript
+- Experience consuming REST APIs
+- Experience with responsive design using HTML and CSS
+- Familiarity with Git and code review workflows
+- Experience with unit testing using Jasmine, Karma or Jest
+
+Nice to have:
+- Experience with RxJS and NgRx state management
+- Basic understanding of accessibility standards

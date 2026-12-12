@@ -1,0 +1,10 @@
+Name: Arjun Mehta (fictional)
+Summary: Junior developer with 1 year of experience in web development.
+
+Experience:
+Junior Developer, BrightApps (2025 - Present)
+- Built small Flask endpoints for an internal tool
+- Wrote SQL queries against a MySQL database
+- Fixed bugs and helped with code reviews
+
+Skills: Python, Flask, MySQL, HTML, Git

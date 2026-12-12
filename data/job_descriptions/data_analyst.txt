@@ -1,0 +1,17 @@
+Job Title: Data Analyst
+Company: Harbor Analytics (fictional)
+
+About the role:
+We are looking for a Data Analyst to turn business data into clear insights for our product team.
+
+Requirements:
+- At least 2 years of experience in data analysis
+- Strong SQL skills for querying large datasets
+- Experience with Python (pandas) or R for analysis
+- Experience building dashboards with Power BI or Tableau
+- Ability to present findings to non-technical stakeholders
+- Understanding of basic statistics such as averages, distributions and A/B testing
+
+Nice to have:
+- Experience with Excel advanced features such as pivot tables
+- Exposure to cloud data warehouses such as BigQuery or Snowflake

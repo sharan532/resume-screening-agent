@@ -1,0 +1,12 @@
+Name: Priya Nair (fictional)
+Summary: Backend developer with 3 years of experience building Python services.
+
+Experience:
+Backend Developer, Orbit Systems (2022 - Present)
+- Built REST APIs using FastAPI serving 50,000 requests per day
+- Designed PostgreSQL schemas and optimized slow queries
+- Containerized services with Docker and deployed to AWS ECS
+- Wrote unit and integration tests with pytest, reaching 85% coverage
+- Set up GitHub Actions CI pipelines
+
+Skills: Python, FastAPI, PostgreSQL, Docker, AWS, pytest, Git
