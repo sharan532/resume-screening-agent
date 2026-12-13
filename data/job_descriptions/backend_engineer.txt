@@ -1,0 +1,18 @@
+Job Title: Backend Engineer (Python)
+Company: Northwind Tech (fictional)
+
+About the role:
+We are looking for a Backend Engineer to build and maintain APIs for our analytics platform.
+
+Requirements:
+- At least 2 years of professional experience with Python
+- Experience building REST APIs with FastAPI or Flask
+- Working knowledge of PostgreSQL or another relational database
+- Experience with Docker and containerized deployments
+- Familiarity with cloud platforms such as AWS or Azure
+- Experience writing automated tests (pytest or similar)
+- Strong written and verbal communication skills
+
+Nice to have:
+- Experience with message queues such as RabbitMQ or Kafka
+- Exposure to CI/CD pipelines
